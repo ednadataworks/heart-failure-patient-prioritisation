@@ -48,5 +48,5 @@ Jamovi · Binomial Logistic Regression · Literature Review · Qualitative Codin
 
 ## Project Context
 
-Academic pilot research project completed as part of Research Methods within my MSc in Artificial Intelligence & Business Analytics at TBS Education (Group 1).
+Academic pilot research project completed as part of Research Methods within my MSc in Artificial Intelligence & Business Analytics at TBS Education.
 ```[cite: 1, 2, 3]
