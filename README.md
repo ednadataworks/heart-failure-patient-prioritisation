@@ -50,5 +50,3 @@ Jamovi · Binomial Logistic Regression · Literature Review · Qualitative Codin
 
 Academic pilot research project completed as part of Research Methods within my MSc in Artificial Intelligence & Business Analytics at TBS Education (Group 1).
 ```[cite: 1, 2, 3]
-
-Si vous le souhaitez, dites-moi si vous voulez ajuster une section (par exemple les chiffres exacts du modèle Jamovi final ou la liste des fichiers inclus) et je mettrai le texte à jour.
